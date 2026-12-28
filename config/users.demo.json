@@ -1,0 +1,13 @@
+{
+  "_comment": "DEMO ONLY. Keys are printed in the README. Create config/users.json (git-ignored) for real keys: python -m compliance_rag.cli hash-key",
+  "roles": {
+    "guest":              {"max_level": "public",     "frameworks": ["HIPAA", "BASEL", "SEC"], "can_read_audit": false},
+    "privacy_analyst":    {"max_level": "internal",   "frameworks": ["HIPAA", "INTERNAL"], "can_read_audit": false},
+    "compliance_officer": {"max_level": "restricted", "frameworks": ["HIPAA", "BASEL", "SEC", "INTERNAL"], "can_read_audit": true}
+  },
+  "users": [
+    {"name": "gita",  "role": "guest",              "key": "demo-guest"},
+    {"name": "priya", "role": "privacy_analyst",    "key": "demo-analyst"},
+    {"name": "omar",  "role": "compliance_officer", "key": "demo-officer"}
+  ]
+}
